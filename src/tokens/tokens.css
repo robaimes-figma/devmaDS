@@ -1,0 +1,87 @@
+/**
+ * Design tokens — semantic names intended to map 1:1 to Figma variables later.
+ * Primitives are referenced only inside this file; components use semantic tokens.
+ */
+:root {
+  /* Primitives (light) */
+  --ds-color-white: #ffffff;
+  --ds-color-gray-50: #f9fafb;
+  --ds-color-gray-100: #f3f4f6;
+  --ds-color-gray-200: #e5e7eb;
+  --ds-color-gray-500: #6b7280;
+  --ds-color-gray-700: #374151;
+  --ds-color-gray-900: #111827;
+  --ds-color-brand-500: #4f46e5;
+  --ds-color-brand-600: #4338ca;
+  --ds-color-brand-700: #3730a3;
+
+  /* Semantic */
+  --color-bg-page: var(--ds-color-gray-50);
+  --color-bg-surface: var(--ds-color-white);
+  --color-bg-brand: var(--ds-color-brand-500);
+  --color-bg-brand-hover: var(--ds-color-brand-600);
+  --color-bg-brand-active: var(--ds-color-brand-700);
+  --color-bg-muted: var(--ds-color-gray-100);
+  --color-bg-muted-hover: var(--ds-color-gray-200);
+
+  --color-text-default: var(--ds-color-gray-900);
+  --color-text-muted: var(--ds-color-gray-500);
+  --color-text-on-brand: var(--ds-color-white);
+
+  --color-border-default: var(--ds-color-gray-200);
+  --color-border-strong: var(--ds-color-gray-500);
+
+  --color-focus-ring: var(--ds-color-brand-500);
+
+  /* Space */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  /* Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+
+  /* Typography */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, monospace;
+
+  --text-body-sm: 0.8125rem;
+  --text-body-md: 0.875rem;
+  --text-body-lg: 1rem;
+  --text-title: 1.25rem;
+
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --duration-fast: 120ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ds-color-gray-900: #f9fafb;
+    --ds-color-gray-700: #e5e7eb;
+    --ds-color-gray-500: #9ca3af;
+    --ds-color-gray-200: #374151;
+    --ds-color-gray-100: #1f2937;
+    --ds-color-gray-50: #111827;
+    --ds-color-white: #030712;
+
+    --color-bg-page: var(--ds-color-gray-50);
+    --color-bg-surface: #0c111d;
+    --color-bg-muted: var(--ds-color-gray-100);
+    --color-bg-muted-hover: var(--ds-color-gray-200);
+
+    --color-text-default: var(--ds-color-gray-900);
+    --color-text-muted: var(--ds-color-gray-500);
+
+    --color-border-default: var(--ds-color-gray-200);
+    --color-border-strong: var(--ds-color-gray-500);
+  }
+}
