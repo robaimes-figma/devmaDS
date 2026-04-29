@@ -13,23 +13,23 @@ React components and CSS design tokens, built with [Vite](https://vite.dev/) and
 - `src/tokens/` — global CSS variables (semantic + primitives)
 - `src/components/` — UI components (barrel export in `src/components/index.ts`)
 
+## Git
+
+This folder is already a Git repository on `main`. For future commits, set your name and email (once globally, or per repo):
+
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
+```
+
 ## Publish to GitHub
 
-1. Create an empty repository on GitHub (no README, or replace later).
+1. Create an empty repository on GitHub (no README, or replace this one later).
 2. From this folder:
 
 ```bash
 git remote add origin https://github.com/YOUR_USER/YOUR_REPO.git
-git branch -M main
 git push -u origin main
 ```
 
-If the repo is not initialized yet:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Vite React design system scaffold"
-```
-
-Then add `origin` and `git push` as above.
+If `origin` already exists, use `git remote set-url origin ...` instead.
