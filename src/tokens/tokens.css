@@ -1,87 +1,142 @@
 /**
- * Design tokens — semantic names intended to map 1:1 to Figma variables later.
- * Primitives are referenced only inside this file; components use semantic tokens.
+ * Rivian-inspired tokens — outdoor EV / adventure marketing aesthetic.
+ * Not affiliated with Rivian; intended for Figma-friendly semantic naming.
+ * Default theme is dark (matches rivian.com hero-heavy look).
  */
 :root {
-  /* Primitives (light) */
-  --ds-color-white: #ffffff;
-  --ds-color-gray-50: #f9fafb;
-  --ds-color-gray-100: #f3f4f6;
-  --ds-color-gray-200: #e5e7eb;
-  --ds-color-gray-500: #6b7280;
-  --ds-color-gray-700: #374151;
-  --ds-color-gray-900: #111827;
-  --ds-color-brand-500: #4f46e5;
-  --ds-color-brand-600: #4338ca;
-  --ds-color-brand-700: #3730a3;
+  color-scheme: dark;
 
-  /* Semantic */
-  --color-bg-page: var(--ds-color-gray-50);
-  --color-bg-surface: var(--ds-color-white);
-  --color-bg-brand: var(--ds-color-brand-500);
-  --color-bg-brand-hover: var(--ds-color-brand-600);
-  --color-bg-brand-active: var(--ds-color-brand-700);
-  --color-bg-muted: var(--ds-color-gray-100);
-  --color-bg-muted-hover: var(--ds-color-gray-200);
+  /* —— Primitives —— */
+  --ds-void: #040504;
+  --ds-night: #0a0d0b;
+  --ds-bark: #141a17;
+  --ds-slate: #1e2622;
+  --ds-moss: #2a3830;
+  --ds-pine: #3d5247;
+  --ds-fog: #8a9690;
+  --ds-mist: #c4ccc7;
+  --ds-snow: #f4f6f4;
 
-  --color-text-default: var(--ds-color-gray-900);
-  --color-text-muted: var(--ds-color-gray-500);
-  --color-text-on-brand: var(--ds-color-white);
+  /* Signature accent (lime / chartreuse — adventure CTA) */
+  --ds-charge: #dff566;
+  --ds-charge-hover: #c8e04d;
+  --ds-charge-active: #b3cc3f;
+  --ds-charge-ink: #1a1f18;
 
-  --color-border-default: var(--ds-color-gray-200);
-  --color-border-strong: var(--ds-color-gray-500);
+  /* Warm secondary highlight */
+  --ds-sunrise: #f0a868;
+  --ds-sunrise-muted: rgba(240, 168, 104, 0.2);
 
-  --color-focus-ring: var(--ds-color-brand-500);
+  /* —— Semantic (dark-first) —— */
+  --color-bg-page: var(--ds-night);
+  --color-bg-elevated: var(--ds-bark);
+  --color-bg-surface: var(--ds-slate);
+  --color-bg-muted: var(--ds-moss);
+  --color-bg-muted-hover: var(--ds-pine);
+  --color-bg-inverse: var(--ds-snow);
 
-  /* Space */
+  --color-bg-brand: var(--ds-charge);
+  --color-bg-brand-hover: var(--ds-charge-hover);
+  --color-bg-brand-active: var(--ds-charge-active);
+
+  --color-text-default: var(--ds-snow);
+  --color-text-muted: var(--ds-fog);
+  --color-text-subtle: rgba(244, 246, 244, 0.55);
+  --color-text-on-brand: var(--ds-charge-ink);
+  --color-text-inverse: var(--ds-night);
+
+  --color-border-default: rgba(255, 255, 255, 0.1);
+  --color-border-strong: rgba(255, 255, 255, 0.2);
+  --color-border-on-light: rgba(10, 13, 11, 0.12);
+
+  --color-focus-ring: var(--ds-charge);
+  --color-accent-soft: var(--ds-sunrise-muted);
+
+  /* —— Space (4px grid) —— */
+  --space-0: 0;
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 0.75rem;
   --space-4: 1rem;
+  --space-5: 1.25rem;
   --space-6: 1.5rem;
   --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
 
-  /* Radius */
+  /* —— Radius —— */
+  --radius-xs: 0.125rem;
   --radius-sm: 0.25rem;
-  --radius-md: 0.375rem;
-  --radius-lg: 0.5rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-pill: 9999px;
 
-  /* Typography */
-  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --font-mono: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, monospace;
+  /* —— Typography —— */
+  --font-display: 'Outfit', system-ui, sans-serif;
+  --font-sans: 'Source Sans 3', system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
 
-  --text-body-sm: 0.8125rem;
-  --text-body-md: 0.875rem;
-  --text-body-lg: 1rem;
-  --text-title: 1.25rem;
+  --text-eyebrow: 0.6875rem;
+  --text-caption: 0.75rem;
+  --text-body-sm: 0.875rem;
+  --text-body-md: 1rem;
+  --text-body-lg: 1.125rem;
+  --text-lead: 1.25rem;
+  --text-title-sm: 1.5rem;
+  --text-title-md: clamp(1.75rem, 3vw, 2.25rem);
+  --text-title-lg: clamp(2.25rem, 4vw, 3.25rem);
+  --text-display: clamp(2.75rem, 6vw, 4.5rem);
 
+  --font-weight-regular: 400;
   --font-weight-medium: 500;
   --font-weight-semibold: 600;
+  --font-weight-bold: 700;
 
-  /* Motion */
+  --leading-tight: 1.1;
+  --leading-snug: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+
+  --tracking-tight: -0.03em;
+  --tracking-wide: 0.12em;
+
+  /* —— Elevation —— */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 24px 48px rgba(0, 0, 0, 0.55);
+  --shadow-glow-accent: 0 0 40px rgba(223, 245, 102, 0.15);
+
+  /* —— Motion —— */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-standard: cubic-bezier(0.2, 0, 0, 1);
-  --duration-fast: 120ms;
+  --duration-fast: 140ms;
+  --duration-normal: 220ms;
+
+  /* —— Layout —— */
+  --container-max: 72rem;
+  --container-narrow: 40rem;
+  --header-height: 4rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ds-color-gray-900: #f9fafb;
-    --ds-color-gray-700: #e5e7eb;
-    --ds-color-gray-500: #9ca3af;
-    --ds-color-gray-200: #374151;
-    --ds-color-gray-100: #1f2937;
-    --ds-color-gray-50: #111827;
-    --ds-color-white: #030712;
-
-    --color-bg-page: var(--ds-color-gray-50);
-    --color-bg-surface: #0c111d;
-    --color-bg-muted: var(--ds-color-gray-100);
-    --color-bg-muted-hover: var(--ds-color-gray-200);
-
-    --color-text-default: var(--ds-color-gray-900);
-    --color-text-muted: var(--ds-color-gray-500);
-
-    --color-border-default: var(--ds-color-gray-200);
-    --color-border-strong: var(--ds-color-gray-500);
-  }
+/**
+ * Light surfaces for contrast sections (e.g. editorial cards on rivian.com).
+ * Apply to a subtree: <section data-surface="light">
+ */
+[data-surface='light'] {
+  color-scheme: light;
+  --color-bg-page: var(--ds-snow);
+  --color-bg-elevated: #ffffff;
+  --color-bg-surface: #ffffff;
+  --color-bg-muted: #eef1ee;
+  --color-bg-muted-hover: #e2e8e4;
+  --color-text-default: var(--ds-night);
+  --color-text-muted: #4a554f;
+  --color-text-subtle: rgba(10, 13, 11, 0.55);
+  --color-border-default: var(--color-border-on-light);
+  --color-border-strong: rgba(10, 13, 11, 0.22);
+  --color-focus-ring: var(--ds-pine);
 }

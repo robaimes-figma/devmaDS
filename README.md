@@ -1,6 +1,6 @@
-# Design system
+# Adventure DS
 
-React components and CSS design tokens, built with [Vite](https://vite.dev/) and TypeScript. This repo is the source of truth until you add a Figma library; token names in `src/tokens/tokens.css` are chosen so they can map to Figma variables later.
+React components and CSS design tokens, built with [Vite](https://vite.dev/) and TypeScript. Token names in `src/tokens/tokens.css` are structured so they can map to Figma variables later.
 
 ## Scripts
 
@@ -15,21 +15,29 @@ React components and CSS design tokens, built with [Vite](https://vite.dev/) and
 
 ## Git
 
-This folder is already a Git repository on `main`. For future commits, set your name and email (once globally, or per repo):
+This folder is a Git repository on `main`. For commits, set your name and email if you have not already:
 
 ```bash
 git config --global user.name "Your Name"
 git config --global user.email "your.email@example.com"
 ```
 
-## Publish to GitHub
+## GitHub
 
-1. Create an empty repository on GitHub (no README, or replace this one later).
-2. From this folder:
+This project’s remote (example — yours may already match):
+
+```text
+git@github.com:robaimes-figma/devmaDS.git
+```
+
+Push updates:
 
 ```bash
-git remote add origin https://github.com/YOUR_USER/YOUR_REPO.git
 git push -u origin main
 ```
 
-If `origin` already exists, use `git remote set-url origin ...` instead.
+If `origin` points at the wrong URL:
+
+```bash
+git remote set-url origin git@github.com:robaimes-figma/devmaDS.git
+```

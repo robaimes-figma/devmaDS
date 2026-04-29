@@ -1,0 +1,28 @@
+.link {
+  font-family: var(--font-sans);
+  font-weight: var(--font-weight-semibold);
+  font-size: inherit;
+  color: var(--ds-charge);
+  text-decoration: none;
+  text-underline-offset: 0.2em;
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+.link:hover {
+  color: var(--ds-charge-hover);
+  text-decoration: underline;
+}
+
+.link:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-xs);
+}
+
+.onLight {
+  color: var(--ds-pine);
+}
+
+.onLight:hover {
+  color: var(--ds-night);
+}

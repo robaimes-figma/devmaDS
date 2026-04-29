@@ -1,50 +1,53 @@
-.shell {
-  max-width: 56rem;
-  margin: 0 auto;
-  padding: var(--space-8) var(--space-4);
-}
-
-.header {
-  margin-bottom: var(--space-8);
-}
-
-.title {
-  font-size: var(--text-title);
-  font-weight: var(--font-weight-semibold);
-  letter-spacing: -0.02em;
-  margin: 0 0 var(--space-2);
-}
-
-.lede {
-  margin: 0;
-  color: var(--color-text-muted);
-  max-width: 40rem;
+.page {
+  min-height: 100dvh;
 }
 
 .section {
-  background: var(--color-bg-surface);
-  border: 1px solid var(--color-border-default);
-  border-radius: var(--radius-lg);
-  padding: var(--space-6);
-  margin-bottom: var(--space-6);
+  padding-block: var(--space-16);
+}
+
+.sectionMuted {
+  background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.02));
+  border-block: 1px solid var(--color-border-default);
 }
 
 .sectionTitle {
-  font-size: var(--text-body-md);
-  font-weight: var(--font-weight-semibold);
-  margin: 0 0 var(--space-4);
+  margin: 0 0 var(--space-2);
 }
 
-.row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-3);
-  align-items: center;
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-8);
 }
 
-.label {
-  font-size: var(--text-body-sm);
+.swatch {
+  border-radius: var(--radius-lg);
+  height: 4.5rem;
+  border: 1px solid var(--color-border-default);
+  box-shadow: var(--shadow-sm);
+}
+
+.swatchLabel {
+  font-size: var(--text-caption);
   color: var(--color-text-muted);
-  width: 100%;
-  margin-bottom: calc(-1 * var(--space-1));
+  margin-top: var(--space-2);
+  font-family: var(--font-mono);
+}
+
+.footer {
+  padding-block: var(--space-12);
+  border-top: 1px solid var(--color-border-default);
+}
+
+.disclaimer {
+  font-size: var(--text-caption);
+  color: var(--color-text-subtle);
+  max-width: 42rem;
+  margin: 0;
+}
+
+.lightBand {
+  padding-block: var(--space-20);
 }

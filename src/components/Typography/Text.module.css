@@ -1,0 +1,31 @@
+.text {
+  font-family: var(--font-sans);
+  margin: 0;
+  color: var(--color-text-default);
+}
+
+.lead {
+  font-size: var(--text-lead);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-muted);
+}
+
+.body {
+  font-size: var(--text-body-md);
+  line-height: var(--leading-relaxed);
+}
+
+.sm {
+  font-size: var(--text-body-sm);
+  line-height: var(--leading-normal);
+}
+
+.caption {
+  font-size: var(--text-caption);
+  line-height: var(--leading-normal);
+  color: var(--color-text-muted);
+}
+
+.muted {
+  color: var(--color-text-muted);
+}

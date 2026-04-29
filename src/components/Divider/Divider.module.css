@@ -1,0 +1,13 @@
+.rule {
+  border: none;
+  height: 1px;
+  margin: 0;
+  background: var(--color-border-default);
+}
+
+.vertical {
+  width: 1px;
+  height: auto;
+  align-self: stretch;
+  min-height: 1.5rem;
+}

@@ -1,0 +1,42 @@
+.hero {
+  position: relative;
+  min-height: min(85dvh, 52rem);
+  display: flex;
+  align-items: flex-end;
+  padding-block: var(--space-16) var(--space-12);
+  overflow: hidden;
+  background: radial-gradient(120% 80% at 70% 20%, rgba(61, 82, 71, 0.45), transparent),
+    radial-gradient(80% 60% at 10% 90%, rgba(223, 245, 102, 0.08), transparent),
+    linear-gradient(165deg, var(--ds-void) 0%, var(--ds-night) 45%, var(--ds-bark) 100%);
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(4, 5, 4, 0.85) 0%, transparent 55%);
+  pointer-events: none;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.kicker {
+  font-family: var(--font-sans);
+  font-size: var(--text-caption);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--ds-charge);
+  margin: 0 0 var(--space-4);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-8);
+}
